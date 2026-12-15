@@ -1,5 +1,7 @@
 (function () {
   const translations = {
+    "Text (332) 256-1931": "Envíe un SMS al (332) 256-1931",
+    "Send a text message": "Enviar mensaje de texto",
     "Starting prices for common services": "Precios iniciales de servicios comunes",
     "Daytime visits within 15 road miles of The Colony include the trip.": "Las visitas diurnas dentro de 15 millas por carretera desde The Colony incluyen el desplazamiento.",
     "Prices shown are starting rates. Longer trips, after-hours visits, vehicle requirements, or extra work can change the total. We confirm the price before dispatch.": "Los precios indicados son iniciales. La distancia, las visitas fuera del horario diurno, los requisitos del vehículo o el trabajo adicional pueden cambiar el total. Confirmamos el precio antes de salir.",
